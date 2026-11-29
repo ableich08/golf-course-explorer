@@ -1,0 +1,7 @@
+# Streamlit Community Cloud installs the modules listed here when you deploy.
+# List every module you import that isn't part of Python's standard library.
+# (Streamlit itself is installed automatically.)
+requests
+pydantic-ai
+streamlit
+plotly 
